@@ -2531,3 +2531,56 @@ button:focus-visible, a:focus-visible { outline: 2px solid #68491f; outline-offs
     .cover *, #invitation *, #audio-toggle, #invitation *::before, #invitation *::after, #open-invitation::before { animation: none !important; transition: none !important; }
     .reveal-ready { opacity: 1; transform: none; }
 }
+
+
+
+/* =================================
+   FONT ARAB NASKHI FINAL
+   ================================= */
+
+[lang="ar"],
+.bismillah,
+.opening-bismillah,
+.opening-salam,
+.arabic-verse,
+.arabic-prayer,
+.closing-arabic {
+    font-family: "Amiri", serif !important;
+    font-weight: 400 !important;
+    font-style: normal;
+    line-height: 2;
+    letter-spacing: normal;
+    word-spacing: normal;
+    direction: rtl;
+    color: #68491f;
+    text-shadow: none;
+}
+
+/* UKURAN AYAT DAN DOA */
+
+.arabic-verse,
+.arabic-prayer {
+    font-size: clamp(27px, 7.5vw, 36px);
+}
+
+/* PENYESUAIAN TAMPILAN HP */
+
+@media (max-width: 480px) {
+
+    .bismillah,
+    .opening-bismillah {
+        font-size: 26px;
+    }
+
+    .opening-salam,
+    .closing-arabic {
+        font-size: 23px;
+    }
+
+    .arabic-verse,
+    .arabic-prayer {
+        font-size: 28px;
+        line-height: 2.1;
+    }
+
+}
