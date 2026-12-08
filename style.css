@@ -2533,11 +2533,43 @@ button:focus-visible, a:focus-visible { outline: 2px solid #68491f; outline-offs
 }
 
 
+/* REVISI KELUARGA — 8 Desember 2026 */
+body { color: #68491f; font-weight: 500; }
+.subtitle, .date, .guest, .opening-message, .opening-date,
+.couple-subtitle, .couple-role, .couple-family, .couple-parents,
+.event-subtitle, .event-intro, .event-day, .event-month, .event-time,
+.event-location, .event-address, .countdown-subtitle, .countdown-date,
+.countdown-box p, .verse-translation, .verse-source, .closing-message,
+.closing-family, .rsvp-subtitle, .rsvp-intro, #rsvp-form label {
+    color: #68491f;
+    font-weight: 600;
+}
+#rsvp-form input, #rsvp-form textarea, #rsvp-form select { font-weight: 600; color: #68491f; }
+#rsvp-form input::placeholder, #rsvp-form textarea::placeholder { color: #79613e; opacity: 1; }
+.guest h2 { font-weight: 600; color: #68491f; }
+.bride, .groom, .opening-name, .closing-name, .couple-title, .couple-name,
+.event-title, .event-card h3, .countdown-title, .spiritual-title {
+    color: #795522;
+    -webkit-text-stroke: 0.22px currentColor;
+}
+.event-map, .rsvp-button, #open-invitation { font-weight: 600; }
+.hijri-date { display: block; font-size: .88em; font-weight: 600; color: #68491f; letter-spacing: .5px; margin-top: 4px; }
+#cover-session[hidden], #guest-session[hidden] { display: none !important; }
+.guest .cover-session { font-size: clamp(14px, 4vw, 18px); margin: 7px auto 0; color: #68491f; font-weight: 600; line-height: 1.4; }
+.guest-session { margin: 12px auto 22px; padding: 14px 10px; border: 1px solid #b89759; border-radius: 14px; background: #fff9ed; color: #68491f; line-height: 1.5; }
+.guest-session p { font-size: 16px; font-weight: 600; }
+.guest-session strong { display: block; font-size: 19px; margin: 5px 0; }
+@media (max-width: 480px) {
+    .cover-content { padding-top: 8px; padding-bottom: 8px; }
+    .date { margin-top: 12px; }
+    .guest { margin-top: 12px; }
+    #open-invitation { margin-top: 14px; }
+    .hijri-date { font-size: .9em; }
+    .guest-session strong { font-size: 17px; }
+}
 
-/* =================================
-   FONT ARAB NASKHI FINAL
-   ================================= */
 
+/* FONT ARAB NASKHI — REVISI 9 DESEMBER 2026 */
 [lang="ar"],
 .bismillah,
 .opening-bismillah,
@@ -2545,7 +2577,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #68491f; outline-offs
 .arabic-verse,
 .arabic-prayer,
 .closing-arabic {
-    font-family: "Amiri", serif !important;
+    font-family: "Amiri", "Traditional Arabic", "Noto Naskh Arabic", serif !important;
     font-weight: 400 !important;
     font-style: normal;
     line-height: 2;
@@ -2554,33 +2586,13 @@ button:focus-visible, a:focus-visible { outline: 2px solid #68491f; outline-offs
     direction: rtl;
     color: #68491f;
     text-shadow: none;
+    -webkit-text-stroke: 0;
 }
-
-/* UKURAN AYAT DAN DOA */
-
-.arabic-verse,
-.arabic-prayer {
+.arabic-verse, .arabic-prayer {
     font-size: clamp(27px, 7.5vw, 36px);
 }
-
-/* PENYESUAIAN TAMPILAN HP */
-
 @media (max-width: 480px) {
-
-    .bismillah,
-    .opening-bismillah {
-        font-size: 26px;
-    }
-
-    .opening-salam,
-    .closing-arabic {
-        font-size: 23px;
-    }
-
-    .arabic-verse,
-    .arabic-prayer {
-        font-size: 28px;
-        line-height: 2.1;
-    }
-
+    .bismillah, .opening-bismillah { font-size: 26px; }
+    .opening-salam, .closing-arabic { font-size: 23px; }
+    .arabic-verse, .arabic-prayer { font-size: 28px; line-height: 2.1; }
 }

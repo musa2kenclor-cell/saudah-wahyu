@@ -49,6 +49,22 @@ if (guestName && guestName.trim()) {
         .textContent = guestName;
 }
 
+
+// Jadwal sesi tamu dari link; link lama tanpa sesi tetap berfungsi.
+const weddingSessions = {"1": "09.00–10.00 WIB", "2": "10.00–11.00 WIB", "3": "12.30–13.30 WIB", "4": "13.30–14.30 WIB"};
+const assignedSession = params.get("sesi");
+const assignedTime = Object.prototype.hasOwnProperty.call(weddingSessions, assignedSession)
+    ? "Sesi " + assignedSession + " — " + weddingSessions[assignedSession]
+    : "";
+if (assignedTime) {
+    const coverSession = document.getElementById("cover-session");
+    const guestSession = document.getElementById("guest-session");
+    document.getElementById("guest-session-time").textContent = "InsyaAllah, " + assignedTime;
+    coverSession.textContent = "Walimah • " + assignedTime;
+    coverSession.hidden = false;
+    guestSession.hidden = false;
+}
+
 // MEMBUKA HALAMAN UNDANGAN
 
 const openButton = document.getElementById(
@@ -170,7 +186,7 @@ if ("IntersectionObserver" in window) {
 // COUNTDOWN MENUJU AKAD NIKAH
 
 const weddingDate = new Date(
-    "2027-01-01T07:00:00+07:00"
+    "2027-01-01T08:00:00+07:00"
 ).getTime();
 
 function updateCountdown() {
@@ -379,6 +395,7 @@ rsvpForm.addEventListener("submit", function (e) {
         "Konfirmasi Kehadiran Pernikahan Saudah & Wahyu\n\n" +
         "Nama: " + name + "\n" +
         "Kehadiran: " + status + "\n" +
+        (assignedTime ? "Sesi undangan: " + assignedTime + "\n" : "") +
         "Jumlah tamu: " + count + " orang\n\n" +
         "Ucapan dan doa:\n" +
         (message || "-") + "\n\n" +
