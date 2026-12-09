@@ -2877,3 +2877,56 @@ body { color: #68491f; font-weight: 500; }
     }
 
 }
+
+
+
+/* ====================================
+   OPTIMASI PERFORMA SCROLL HP
+   ==================================== */
+
+@media (max-width: 768px) {
+
+    /* Kurangi jumlah kelopak bunga */
+    #cover .falling-petal:nth-child(n+7) {
+        display: none !important;
+    }
+
+    /* Kurangi jumlah partikel cahaya */
+    #cover .gold-light:nth-child(n+21) {
+        display: none !important;
+    }
+
+    /* Ringankan efek partikel */
+    #cover .gold-light {
+        box-shadow: 0 0 6px #ffdfa0;
+    }
+
+    /* Ornamen tetap terlihat, tanpa gerakan berulang */
+    .couple-section::before,
+    .couple-section::after {
+        animation: none !important;
+    }
+
+}
+
+/* Animasi kemunculan teks lebih responsif */
+@media (max-width: 768px) and
+       (prefers-reduced-motion: no-preference) {
+
+    #invitation .reveal-ready {
+        transform: translateY(10px);
+        transition: opacity 0.45s ease,
+                    transform 0.45s ease !important;
+        transition-delay: 0s !important;
+    }
+
+    #invitation .reveal-ready.reveal-visible {
+        opacity: 1;
+        transform: none;
+    }
+
+    #invitation.is-open .opening-content {
+        animation-duration: 0.55s;
+    }
+
+}
