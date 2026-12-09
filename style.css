@@ -2770,3 +2770,80 @@ body { color: #68491f; font-weight: 500; }
     }
 
 }
+/* ===== FINAL FIX SAMPUL MOBILE ===== */
+@media (max-width: 600px) {
+
+  #cover .cover-content {
+    width: 100%;
+    max-width: 320px !important;
+    margin: 0 auto !important;
+    padding: 72px 18px 28px !important;
+  }
+
+  #cover .bismillah {
+    position: relative !important;
+    top: 24px !important;
+    display: block !important;
+    font-size: 21px !important;
+    line-height: 1.7 !important;
+    margin: 0 0 22px !important;
+    text-align: center !important;
+  }
+
+  #cover .subtitle {
+    font-size: 10px !important;
+    letter-spacing: 3px !important;
+    margin: 6px 0 18px !important;
+  }
+
+  #cover .bride,
+  #cover .groom {
+    font-size: clamp(42px, 13vw, 58px) !important;
+    line-height: 1.08 !important;
+    margin: 0 !important;
+  }
+
+  #cover .ampersand {
+    font-size: 28px !important;
+    margin: 8px 0 !important;
+  }
+
+  #cover .date {
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+    margin-top: 16px !important;
+  }
+
+  #cover .hijri-date {
+    font-size: 14px !important;
+    margin-top: 6px !important;
+  }
+
+  #cover .guest {
+    max-width: 250px !important;
+    margin: 18px auto 0 !important;
+  }
+
+  #cover .guest p {
+    font-size: 15px !important;
+    margin-bottom: 6px !important;
+  }
+
+  #cover #guest-name {
+    font-size: clamp(18px, 6vw, 24px) !important;
+    line-height: 1.35 !important;
+    font-weight: 600 !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  #cover #open-invitation {
+    font-size: 18px !important;
+    padding: 13px 30px !important;
+    margin-top: 18px !important;
+    gap: 10px !important;
+  }
+
+  #cover #open-invitation .open-arrow {
+    margin-left: 6px !important;
+  }
+}
