@@ -2554,18 +2554,12 @@ body { color: #68491f; font-weight: 500; }
 }
 .event-map, .rsvp-button, #open-invitation { font-weight: 600; }
 .hijri-date { display: block; font-size: .88em; font-weight: 600; color: #68491f; letter-spacing: .5px; margin-top: 4px; }
-#cover-session[hidden], #guest-session[hidden] { display: none !important; }
-.guest .cover-session { font-size: clamp(14px, 4vw, 18px); margin: 7px auto 0; color: #68491f; font-weight: 600; line-height: 1.4; }
-.guest-session { margin: 12px auto 22px; padding: 14px 10px; border: 1px solid #b89759; border-radius: 14px; background: #fff9ed; color: #68491f; line-height: 1.5; }
-.guest-session p { font-size: 16px; font-weight: 600; }
-.guest-session strong { display: block; font-size: 19px; margin: 5px 0; }
 @media (max-width: 480px) {
     .cover-content { padding-top: 8px; padding-bottom: 8px; }
     .date { margin-top: 12px; }
     .guest { margin-top: 12px; }
     #open-invitation { margin-top: 14px; }
     .hijri-date { font-size: .9em; }
-    .guest-session strong { font-size: 17px; }
 }
 
 
