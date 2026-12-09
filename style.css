@@ -2639,3 +2639,18 @@ body { color: #68491f; font-weight: 500; }
     .event-card .event-month { font-size: 19px; }
     #open-invitation { padding: 14px 28px; }
 }
+
+
+
+/* TURUNKAN POSISI BASMALAH SAMPUL */
+
+.cover .bismillah {
+    position: relative;
+    top: 18px !important;
+}
+
+@media (max-width: 480px) {
+    .cover .bismillah {
+        top: 22px !important;
+    }
+}
