@@ -2654,3 +2654,40 @@ body { color: #68491f; font-weight: 500; }
         top: 22px !important;
     }
 }
+
+/* FINAL POSISI BASMALAH */
+
+.cover .bismillah {
+    position: relative;
+    top: 30px !important;
+    margin-bottom: 22px !important;
+}
+
+.cover .subtitle {
+    position: relative;
+    top: 10px;
+}
+
+.opening .opening-bismillah {
+    position: relative;
+    top: 20px !important;
+}
+
+.opening .opening-salam {
+    position: relative;
+    top: 10px;
+}
+
+/* KHUSUS TAMPILAN HP */
+
+@media (max-width: 600px) {
+    .cover .bismillah {
+        top: 34px !important;
+        font-size: 23px !important;
+    }
+
+    .opening .opening-bismillah {
+        top: 24px !important;
+        font-size: 24px !important;
+    }
+}
