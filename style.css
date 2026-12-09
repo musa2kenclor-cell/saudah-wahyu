@@ -2847,3 +2847,33 @@ body { color: #68491f; font-weight: 500; }
     margin-left: 6px !important;
   }
 }
+
+
+
+/* PENYEMPURNAAN DETAIL SAMPUL */
+
+@media (max-width: 600px) {
+
+    #cover .subtitle {
+        position: relative;
+        top: 10px !important;
+        letter-spacing: 2.5px !important;
+    }
+
+    #cover #guest-name {
+        max-width: 220px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        font-size: 20px !important;
+        line-height: 1.4 !important;
+        text-wrap: balance;
+    }
+
+    #cover #open-invitation {
+        font-size: 17px !important;
+        padding: 12px 26px !important;
+        min-height: 46px !important;
+        gap: 10px !important;
+    }
+
+}
