@@ -2691,3 +2691,82 @@ body { color: #68491f; font-weight: 500; }
         font-size: 24px !important;
     }
 }
+
+
+
+/* FINAL KOMPOSISI SAMPUL HP */
+
+@media (max-width: 600px) {
+
+    #cover .cover-content {
+        width: 100%;
+        max-width: 340px;
+        padding: 16px 12px;
+    }
+
+    #cover .bismillah {
+        position: relative;
+        top: 0 !important;
+        margin-top: 0 !important;
+        margin-bottom: 16px !important;
+        font-size: 23px !important;
+        line-height: 1.8 !important;
+    }
+
+    #cover .subtitle {
+        position: relative;
+        top: 0 !important;
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        margin: 0 0 18px !important;
+    }
+
+    #cover .bride,
+    #cover .groom {
+        font-size: clamp(48px, 14vw, 66px);
+        line-height: 1.2;
+        padding: 4px 0;
+        margin: 0;
+    }
+
+    #cover .ampersand {
+        font-size: 30px;
+        margin: 5px 0;
+    }
+
+    #cover .date {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-top: 16px;
+    }
+
+    #cover .hijri-date {
+        font-size: 15px;
+        margin-top: 4px;
+    }
+
+    #cover .guest {
+        max-width: 260px;
+        margin: 16px auto 0;
+    }
+
+    #cover .guest p {
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    #cover #guest-name {
+        font-size: clamp(20px, 5.5vw, 25px);
+        line-height: 1.4;
+        font-weight: 600;
+        overflow-wrap: anywhere;
+    }
+
+    #cover #open-invitation {
+        font-size: 19px;
+        padding: 12px 26px;
+        margin-top: 18px;
+        gap: 12px;
+    }
+
+}
