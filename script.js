@@ -59,7 +59,7 @@ const assignedTime = Object.prototype.hasOwnProperty.call(weddingSessions, assig
 if (assignedTime) {
     const coverSession = document.getElementById("cover-session");
     const guestSession = document.getElementById("guest-session");
-    document.getElementById("guest-session-time").textContent = "InsyaAllah, " + assignedTime;
+    document.getElementById("guest-session-time").textContent = assignedTime;
     coverSession.textContent = "Walimah • " + assignedTime;
     coverSession.hidden = false;
     guestSession.hidden = false;

@@ -2596,3 +2596,52 @@ body { color: #68491f; font-weight: 500; }
     .opening-salam, .closing-arabic { font-size: 23px; }
     .arabic-verse, .arabic-prayer { font-size: 28px; line-height: 2.1; }
 }
+
+
+/* REVISI DETAIL TAMPILAN — 9 DESEMBER 2026 */
+#rsvp-form select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 48px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2389652e' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    background-size: 18px 18px;
+    min-height: 48px;
+}
+/* Angka sejajar dengan tinggi seragam, tanpa mengubah jenis huruf utama. */
+.cover .date, .opening-date, .countdown-date,
+.event-card .event-day, .event-card .event-month, .hijri-date,
+.event-time, #rsvp-form select {
+    font-variant-numeric: lining-nums tabular-nums;
+    font-feature-settings: "lnum" 1, "tnum" 1;
+    letter-spacing: 0.035em;
+}
+.cover .date, .opening-date, .countdown-date { line-height: 1.45; }
+.event-card .event-day { line-height: 1.35; letter-spacing: .11em; margin-bottom: 8px; }
+.event-card .event-number { line-height: 1.05; margin: 0 0 10px; font-variant-numeric: lining-nums tabular-nums; }
+.event-card .event-month { line-height: 1.45; letter-spacing: .055em; }
+.hijri-date { margin-top: 5px; line-height: 1.45; }
+/* Ruang tambahan di atas basmalah sampul, tanpa menutupi bunga. */
+.cover .bismillah { margin-top: 16px; margin-bottom: 10px; line-height: 1.75; }
+#open-invitation {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.25;
+    min-height: 48px;
+    max-width: 100%;
+}
+#open-invitation::after { content: none; }
+#open-invitation .open-arrow { display: block; width: 20px; height: 20px; flex: 0 0 20px; }
+@media (max-width: 480px) {
+    .cover .bismillah { font-size: clamp(22px, 6.3vw, 26px); margin-top: 20px; }
+    .cover .subtitle { margin-bottom: 12px; }
+    .cover .date { font-size: 17px; }
+    .cover .date::after { margin-top: 6px; }
+    .event-card .event-number { font-size: clamp(62px, 18vw, 76px); }
+    .event-card .event-month { font-size: 19px; }
+    #open-invitation { padding: 14px 28px; }
+}
